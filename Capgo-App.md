@@ -13,7 +13,7 @@ Download the app:
 
 # Demo
 
-[Simulator_Screen_Recording_-_iPhone_13_mini_-_2021-12-28_at_02.38.02.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/362d6c6e-e9a2-43d3-8190-9ed1b77e2dbb/Simulator_Screen_Recording_-_iPhone_13_mini_-_2021-12-28_at_02.38.02.mov)
+https://user-images.githubusercontent.com/4084527/163660659-df47248e-ebfb-4c54-846e-281fe3248dac.mov
 
 ## Test your own app
 
@@ -23,11 +23,13 @@ Connect your account.
 
 Like below
 
-![IMG_9102.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4d3b277-2f43-4f95-acb0-4faef155cb0d/IMG_9102.png)
+![image](https://user-images.githubusercontent.com/4084527/163660693-fb5446ea-ec37-48c4-b6a7-f3a9d1870bf5.png)
+
 
 ### Then click to it to see all version uploaded:
 
-![IMG_9103.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/669745fe-116c-4327-a868-855f3897ff22/IMG_9103.png)
+![image](https://user-images.githubusercontent.com/4084527/163660706-71d10686-a576-4dc4-be2c-a42ce813a198.png)
+
 
 If you click on one, you can test the version directly in the test app
 
@@ -38,7 +40,7 @@ If you click on one, you can test the version directly in the test app
 
 Shake your phone at any time to see the menu below
 
-![IMG_9104.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/20ffb05c-50cd-4d2b-873d-3434e6f2a416/IMG_9104.png)
+![image](https://user-images.githubusercontent.com/4084527/163660713-dbfd8d37-494d-4ce2-a696-67faa02f4b01.png)
 
 ## Share app to other user
 
