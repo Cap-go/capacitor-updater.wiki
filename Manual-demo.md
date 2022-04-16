@@ -27,4 +27,4 @@ App.addListener('appStateChange', async(state) => {
 
 Check the demo app for more info 
 
-[demo-app/App.vue at main · Cap-go/demo-app](https://github.com/Cap-go/demo-app/blob/main/src/App.vue)
+[Cap-go/demo-app](https://github.com/Cap-go/demo-app/blob/main/src/App.vue)
