@@ -79,7 +79,7 @@ Build your own logic in JavaScript
 
 ## Tutorial
 
-[Manual demo](https://www.notion.so/Manual-demo-96ca03186f334ed3878de86e513c1b1b)
+[Manual demo](https://github.com/Cap-go/capacitor-updater/wiki/Manual-demo)
 
 ## Documentation
 
@@ -97,13 +97,11 @@ Build your own logic in JavaScript
 
 Everything is open source and under the AGPL-3.0 License.
 
-<aside>
 💡 AGPL-3.0 mean if someone modify the code of the project, it’s mandatory to publish it in open-source with same licensing.
 If you use the code without modification, that doesn’t concern you. 
 See issue below for more details :
 https://github.com/Cap-go/capacitor-updater/issues/7
 
-</aside>
 
 NPM package will be migrated in Capgo NPM Organization soon.
 
