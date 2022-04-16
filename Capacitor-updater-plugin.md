@@ -421,7 +421,7 @@ Otherwise, you will stay stuck on the downloaded code.
 
 This is a different section in the doc, click here to access:
 
-[](https://doc.capgo.app/Auto-update-2cf9edda70484d7fa57111ab9c435d08)
+[Auto-updates](https://doc.capgo.app/Auto-update-2cf9edda70484d7fa57111ab9c435d08)
 
 ## Statistics
 
