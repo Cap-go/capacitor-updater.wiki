@@ -1,4 +1,4 @@
-## Join Discord Community
+# Join Discord Community
 
 [Join the Capacitor-updater Discord Server!](https://discord.gg/VnYRvBfgA6)
 
