@@ -11,12 +11,22 @@ npm i @capgo/capacitor-updater
 npx cap sync
 ```
 
-Remove all your previous config to only let this:
-
-```jsx
-CapacitorUpdater: {
+Remove all your previous config:
+```json
+{
+  CapacitorUpdater: {
+      autoUpdateURL: "https...",
+      ...
+  },
+}
+```
+to only let this:
+```json
+{
+  CapgoCapacitorUpdater: {
       autoUpdate: true,
-},
+  },
+}
 ```
 
 > ⚠️ If you were using your own server, with `autoUpdateURL`, I will upgrade this guide soon for you.
@@ -40,11 +50,13 @@ This will also remove the need to update often the plugin, most update will be d
 > ⚠️ Reset when update become default, so if you prefer not to remove all download version when update from the store, do this:
 
 
-```jsx
-CapacitorUpdater: {
+```json
+{
+  CapgoCapacitorUpdater: {
       autoUpdate: true,
       resetWhenUpdate: false,
-},
+  },
+}
 ```
 
 For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
