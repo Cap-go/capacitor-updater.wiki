@@ -4,6 +4,8 @@
 
 # Choose between Auto and Manual
 
+In auto mode, part of logic is handled by the Native code, updates are decided server side, this is more secure and allow fine grain update as AB test or Partial deploy.
+ 
 In manual mode, all the logic is handled by the JS, that some good and some bad in both scenario.
 
 ## Auto
@@ -16,7 +18,7 @@ In manual mode, all the logic is handled by the JS, that some good and some bad 
   - Statistics of updates available
   - Possibility to revert user
   - Channels to share version to your team
-  - Define advanced strategies
+  - Define advanced strategies like AB test or partial deploy
 </details>
 
 <details>
