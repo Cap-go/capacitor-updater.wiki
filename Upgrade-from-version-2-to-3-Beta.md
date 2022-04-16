@@ -8,6 +8,7 @@ npm remove capacitor-updater
 
 npm i @capgo/cli
 npm i @capgo/capacitor-updater
+npx cap sync
 ```
 
 Remove all your previous config to only let this:
