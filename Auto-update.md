@@ -35,7 +35,7 @@ After install capacitor-updater to your project, add this to your config:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapacitorUpdater": {
+		"CapgoCapacitorUpdater": {
 			"autoUpdate": true
 		}
 	}
@@ -52,7 +52,7 @@ This can be done by calling within your app `notifyAppReady`.
 Do it as soon as possible.
 
 ```tsx
-CapacitorUpdater.notifyAppReady()
+CapgoCapacitorUpdater.notifyAppReady()
 ```
 
 ### User flow
@@ -77,7 +77,7 @@ To upload version at each commit setup CI/CD with this guide
 
 To have more control over auto-update system, I added 1 settings to allow you:
 
-- `resetWhenUpdate` : When store update happen, force reset to native version
+- `resetWhenUpdate` : When store update happen, disable force reset to native version
 
 You have also other config available only on the [web app](https://web.capgo.app/login)
 
@@ -89,9 +89,9 @@ To configure the plugin, use these settings:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapacitorUpdater": {
+		"CapgoCapacitorUpdater": {
 			"autoUpdateUrl": "https://capgo.app/api/latest?appid=**.****.***&channel=dev",
-			"resetWhenUpdate": true
+			"resetWhenUpdate": false
 		}
 	}
 }
@@ -102,9 +102,9 @@ To configure the plugin, use these settings:
 When `disableAutoUpdateBreaking` is true, you can listen to event to know when app refuse to do major braking update.
 
 ```jsx
-import { CapacitorUpdater } from 'capacitor-updater';
+import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater';
 
-CapacitorUpdater.addListener('majorAvailable', (info: any) => {
+CapgoCapacitorUpdater.addListener('majorAvailable', (info: any) => {
   console.log('majorAvailable was fired', info.version);
 });
 ```
