@@ -23,7 +23,7 @@ Remove all your previous config:
 to only let this:
 ```json
 {
-  CapgoCapacitorUpdater: {
+  CapacitorUpdater: {
       autoUpdate: true,
   },
 }
@@ -34,6 +34,8 @@ Meanwhile, have a look at the new upload option `external` who allow you to send
 This has been made for companies with strict privacy policy.
 In external mode, the code will never land to Capgo server, we just store the URL and send it to device, they will direct download it.
 In the standard way, the code is zipped and stored in our server, but we will never open it or use it either.
+
+
 
 All configuration become server side for auto-update, to give you more control on how you send an update to users.
 
@@ -52,7 +54,7 @@ This will also remove the need to update often the plugin, most update will be d
 
 ```json
 {
-  CapgoCapacitorUpdater: {
+  CapacitorUpdater: {
       autoUpdate: true,
       resetWhenUpdate: false,
   },
