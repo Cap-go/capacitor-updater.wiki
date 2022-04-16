@@ -71,7 +71,7 @@ Before using the CLI, you should register here : [https://web.capgo.app/registe
 
 [Auto-update on premise](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update-on-premise)
 
-[Upgrade from version 2 to 3 Beta](https://www.notion.so/Upgrade-from-version-2-to-3-Beta-6414479975f94398bb3095b9e789dcb9)
+[Upgrade from version 2 to 3 Beta](https://github.com/Cap-go/capacitor-updater/wiki/Upgrade-from-version-2-to-3-Beta)
 
 # Manual update
 
