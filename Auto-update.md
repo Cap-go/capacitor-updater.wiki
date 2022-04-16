@@ -35,7 +35,7 @@ After install capacitor-updater to your project, add this to your config:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapgoCapacitorUpdater": {
+		"CapacitorUpdater": {
 			"autoUpdate": true
 		}
 	}
@@ -51,8 +51,10 @@ This can be done by calling within your app `notifyAppReady`.
 
 Do it as soon as possible.
 
-```tsx
-CapgoCapacitorUpdater.notifyAppReady()
+```ts
+import { CapacitorUpdater } from '@capgo/capacitor-updater'
+
+CapacitorUpdater.notifyAppReady()
 ```
 
 ### User flow
@@ -89,8 +91,8 @@ To configure the plugin, use these settings:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapgoCapacitorUpdater": {
-			"autoUpdateUrl": "https://capgo.app/api/latest?appid=**.****.***&channel=dev",
+		"CapacitorUpdater": {
+			"autoUpdate": true,
 			"resetWhenUpdate": false
 		}
 	}
@@ -102,9 +104,9 @@ To configure the plugin, use these settings:
 When `disableAutoUpdateBreaking` is true, you can listen to event to know when app refuse to do major braking update.
 
 ```jsx
-import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater';
+import { CapacitorUpdater } from '@capgo/capacitor-updater';
 
-CapgoCapacitorUpdater.addListener('majorAvailable', (info: any) => {
+CapacitorUpdater.addListener('majorAvailable', (info: any) => {
   console.log('majorAvailable was fired', info.version);
 });
 ```
