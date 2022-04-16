@@ -3,7 +3,7 @@ It allows developers to use capacitor-updater with auto-update mode link to Capg
 ## Install
 
 ```bash
-npm install capacitor-updater
+npm install @capgo/capacitor-updater
 npx cap sync
 ```
 
