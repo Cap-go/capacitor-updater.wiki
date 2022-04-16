@@ -59,15 +59,25 @@ To fix that, use auto-update.
 
 ## **API**
 
-- `download(...)`
-- `set(...)`
-- `delete(...)`
-- `list()`
-- `reset()`
-- `current()`
-- `reload()`
-- `versionName()`
-- `notifyAppReady()`
+* [`download(...)`](#download)
+* [`set(...)`](#set)
+* [`getId()`](#getid)
+* [`delete(...)`](#delete)
+* [`list()`](#list)
+* [`reset(...)`](#reset)
+* [`current()`](#current)
+* [`reload()`](#reload)
+* [`versionName()`](#versionname)
+* [`notifyAppReady()`](#notifyappready)
+* [`delayUpdate()`](#delayupdate)
+* [`cancelDelay()`](#canceldelay)
+* [`addListener('download', ...)`](#addlistenerdownload)
+* [`addListener('majorAvailable', ...)`](#addlistenermajoravailable)
+* [`addListener('updateAvailable', ...)`](#addlistenerupdateavailable)
+* [`addListener(string, ...)`](#addlistenerstring)
+* [`removeAllListeners()`](#removealllisteners)
+* [Interfaces](#interfaces)
+* [Type Aliases](#type-aliases)
 
 ### download(...)
 
