@@ -83,7 +83,7 @@ Build your own logic in JavaScript
 
 ## Documentation
 
-[Capacitor-updater plugin](https://www.notion.so/Capacitor-updater-plugin-3879f1e937014c3caf86848afcade64a)
+[Capacitor-updater plugin](https://github.com/Cap-go/capacitor-updater/wiki/Capacitor-updater-plugin)
 
 # Roadmap
 
