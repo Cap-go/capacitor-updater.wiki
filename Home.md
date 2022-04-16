@@ -53,7 +53,7 @@ Let the plugin handle all for you
 
 Setup all in 5 mins
 
-[automatic build and release with github actions](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
+[automatic build and release with GitHub actions](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
 
 Auto-push your version after each commit with GitHub action
 
@@ -67,7 +67,7 @@ Before using the CLI, you should register here : [https://web.capgo.app/registe
 
 [Capgo App](https://www.notion.so/Capgo-App-efa64fd5345749fcaddc53b02ffccd88)
 
-[Auto update](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update)
+[Auto-update](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update)
 
 [Auto-update on premise](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update-on-premise)
 
@@ -87,7 +87,7 @@ Build your own logic in JavaScript
 
 # Roadmap
 
-[Roadmap](https://www.notion.so/Roadmap-6260e4819a2148f8a3529ea9ea09ac8c)
+[Roadmap](https://github.com/orgs/Cap-go/projects/1)
 
 ## Our demo app
 
@@ -95,13 +95,13 @@ Build your own logic in JavaScript
 
 # Open source
 
-Everything is open source and under the AGPL-3.0 Licence.
+Everything is open source and under the AGPL-3.0 License.
 
 <aside>
 💡 AGPL-3.0 mean if someone modify the code of the project, it’s mandatory to publish it in open-source with same licensing.
 If you use the code without modification, that doesn’t concern you. 
 See issue below for more details :
-https://github.com/riderx/capacitor-updater/issues/7
+https://github.com/Cap-go/capacitor-updater/issues/7
 
 </aside>
 
