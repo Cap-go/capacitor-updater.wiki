@@ -1,7 +1,7 @@
 ## Install
 
 ```bash
-npm i -g capgo
+npm i -g capgo/cli
 ```
 
 ## Usage
