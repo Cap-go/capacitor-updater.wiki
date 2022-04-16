@@ -1,14 +1,14 @@
 You can add this code to your app to use manual download
 
 ```jsx
-import { CapacitorUpdater } from 'capacitor-updater'
+import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater'
 import { SplashScreen } from '@capacitor/splash-screen'
 import { App } from '@capacitor/app'
 let data = {version: ""}
 App.addListener('appStateChange', async(state) => {
      if (state.isActive) {
        // Do the download during user active app time to prevent failed download
-       data = await CapacitorUpdater.download({
+       data = await CapgoCapacitorUpdater.download({
        url: 'https://github.com/Cap-go/demo-app/releases/download/0.0.4/dist.zip',
        })
      }
@@ -16,7 +16,7 @@ App.addListener('appStateChange', async(state) => {
        // Do the switch when user leave app
        SplashScreen.show()
        try {
-         await CapacitorUpdater.set(data)
+         await CapgoCapacitorUpdater.set(data)
        } catch (err) {
          console.log(err)
          SplashScreen.hide() // in case the set fail, otherwise the new app will have to hide it
