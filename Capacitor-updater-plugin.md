@@ -50,11 +50,11 @@ You can list the version and manage it with the command below.
   }
 ```
 
-⚠️ *Be extra careful when you update manually.* If you send a broken update, the app will crash until the user uninstall it.
+> ⚠️ *Be extra careful when you update manually.* If you send a broken update, the app will crash until the user uninstall it.
 To fix that, use auto-update.
 
  
-⛔ The Live Update feature only works on HTML, CSS, JS changes, if you update native code, you must resubmit to the app store.
+> ⛔ The Live Update feature only works on HTML, CSS, JS changes, if you update native code, you must resubmit to the app store.
 
 
 ## **API**
@@ -429,10 +429,7 @@ Starting from version 1.3.0 the update system send stats!
 
 By default, all stats are sent to our server, to understand usage.
 
-<aside>
-💡 No private data are sent for stats, only random UUID, version update, version native app, platform, action, and app ID.
-
-</aside>
+> 💡 No private data are sent for stats, only random UUID, version update, version native app, platform, action, and app ID.
 
 If you want to send data to your server instead, change the config below:
 
