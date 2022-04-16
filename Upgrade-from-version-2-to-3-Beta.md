@@ -1,7 +1,11 @@
 This documentation will explain how to upgrade to the version 3 of auto-update
 
 ```bash
-npm i capacitor-updater@3.0.0-beta.15
+npm remove -g capgo
+npm remove capacitor-updater
+
+npm i @capgo/cli
+npm i @capgo/capacitor-updater
 ```
 
 Remove all your previous config to only let this:
