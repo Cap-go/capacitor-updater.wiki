@@ -83,7 +83,7 @@ Build your own logic in JavaScript
 
 [Capacitor-updater plugin](https://github.com/Cap-go/capacitor-updater/wiki/Capacitor-updater-plugin)
 
-[Manual update on premise](https://github.com/Cap-go/capacitor-updater/wiki/Manual-demo)
+[Manual update on premise](https://github.com/Cap-go/capacitor-updater/wiki/Manual-mode)
 
 # Roadmap
 
