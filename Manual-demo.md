@@ -9,6 +9,7 @@ But to make it possible, it is necessary for all of us to do our part, including
 Capgo offer can't suit you, then put your own price and back a bootstrapped Maker 
 [HERE](https://github.com/sponsors/riderx) on your own terms.
 
+# Quick install
 You can add this code to your app to use manual download
 
 ```jsx
