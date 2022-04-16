@@ -15,7 +15,7 @@ All command should be run in your app folder with capacitor project inited. See 
 `capgo add [appId] --apikey=********` 
 
 
-💡 All option will be guessed in your config if not provided
+> 💡 All option will be guessed in your config if not provided
 
 Optionally, you can give:
 
@@ -36,11 +36,10 @@ Optionally, you can give:
 - external zip link with `-external` to use zipped version from external storage, it should be a zip URL in HTTPS
 
 
-⛔ Version should be greater than “0.0.0”
+> ⛔ Version should be greater than “0.0.0”
 
 
-💡 Don't forget to update the version number each time you send one, or device will don't see the update
-
+> 💡 Don't forget to update the version number each time you send one, or device will don't see the update
 
 
 ### **Send version to Cloud channel**
