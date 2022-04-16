@@ -17,7 +17,7 @@ You have to configure the plugin to use your own URL like that:
 
 ## Server API
 
-The plugin will call each time the app is open your URL with these headers:
+The plugin will call the API each time the app is open your URL with these headers:
 ```json
 {
             "cap_platform": "ios" | "android",
