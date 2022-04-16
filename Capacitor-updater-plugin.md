@@ -14,7 +14,7 @@ Then reload the view when user is away.
 You can list the version and manage it with the command below.
 
 ```tsx
-  import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater'
+  import { CapacitorUpdater } from '@capgo/capacitor-updater'
   import { SplashScreen } from '@capacitor/splash-screen'
   import { App } from '@capacitor/app'
 
@@ -22,7 +22,7 @@ You can list the version and manage it with the command below.
   App.addListener('appStateChange', async(state) => {
       if (state.isActive) {
         // Do the download during user active app time to prevent failed download
-        data = await CapgoCapacitorUpdater.download({
+        data = await CapacitorUpdater.download({
         url: 'https://github.com/Cap-go/demo-app/releases/download/0.0.2/dist.zip',
         })
       }
@@ -30,7 +30,7 @@ You can list the version and manage it with the command below.
         // Do the switch when user leave app
         SplashScreen.show()
         try {
-          await CapgoCapacitorUpdater.set(data)
+          await CapacitorUpdater.set(data)
         } catch (err) {
           console.log(err)
           SplashScreen.hide() // in case the set fail, otherwise the new app will have to hide it
@@ -40,12 +40,12 @@ You can list the version and manage it with the command below.
 
   // or do it when click on button
   const updateNow = async () => {
-    const version = await CapgoCapacitorUpdater.download({
+    const version = await CapacitorUpdater.download({
       url: 'https://github.com/Cap-go/demo-app/releases/download/0.0.2/dist.zip',
     })
     // show the splashscreen to let the update happen
     SplashScreen.show()
-    await CapgoCapacitorUpdater.set(version)
+    await CapacitorUpdater.set(version)
     SplashScreen.hide() // in case the set fail, otherwise the new app will have to hide it
   }
 ```
@@ -382,9 +382,9 @@ Do not password encrypt this file, or it will fail to unpack.
 ### Listen to download events
 
 ```javascript
-  import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater';
+  import { CapacitorUpdater } from '@capgo/capacitor-updater';
 
-CapgoCapacitorUpdater.addListener('download', (info: any) => {
+CapacitorUpdater.addListener('download', (info: any) => {
   console.log('download was fired', info.percent);
 });
 ```
@@ -401,7 +401,7 @@ constructor(
   ...
   private ngZone: NgZone
   ...) {
-	CapgoCapacitorUpdater.addListener("download", (state: DownloadEvent) => {
+	CapacitorUpdater.addListener("download", (state: DownloadEvent) => {
 	      this.ngZone.run(() => {
 	        this.updatingDownloadProgress = state.percent; 
 	      });
@@ -439,7 +439,7 @@ If you want to send data to your server instead, change the config below:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapgoCapacitorUpdater": {
+		"CapacitorUpdater": {
 			"statsUrl": "YOUR_URL"
 		}
 	}
@@ -454,8 +454,8 @@ What your server will receive is :
 	"device_id": "*******", // unique id per app install
 	"platform": "ios", // or android
 	"action": "set", // can be set, delete, set_fail, reset, revert
-  "version_name": "1.2.3", // version of the web build
-  "version_build": "1.2.0", // version of the native build
+        "version_name": "1.2.3", // version of the web build
+        "version_build": "1.2.0", // version of the native build
 }
 ```
 
