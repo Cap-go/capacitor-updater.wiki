@@ -42,8 +42,8 @@ This will also remove the need to update often the plugin, most update will be d
 ```jsx
 CapacitorUpdater: {
       autoUpdate: true,
-			resetWhenUpdate: false,
+      resetWhenUpdate: false,
 },
 ```
 
-For now only the first public channel is use, in the future public will change to something related to AB test, if more than one is set.
+For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
