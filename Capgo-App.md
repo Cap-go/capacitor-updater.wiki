@@ -23,12 +23,12 @@ Connect your account.
 
 Like below
 
-![image](https://user-images.githubusercontent.com/4084527/163660693-fb5446ea-ec37-48c4-b6a7-f3a9d1870bf5.png)
+<img src="https://user-images.githubusercontent.com/4084527/163660693-fb5446ea-ec37-48c4-b6a7-f3a9d1870bf5.png" width="500" />
 
 
 ### Then click to it to see all version uploaded:
 
-![image](https://user-images.githubusercontent.com/4084527/163660706-71d10686-a576-4dc4-be2c-a42ce813a198.png)
+<img src="https://user-images.githubusercontent.com/4084527/163660706-71d10686-a576-4dc4-be2c-a42ce813a198.png" width="500" />
 
 
 If you click on one, you can test the version directly in the test app
@@ -40,7 +40,7 @@ If you click on one, you can test the version directly in the test app
 
 Shake your phone at any time to see the menu below
 
-![image](https://user-images.githubusercontent.com/4084527/163660713-dbfd8d37-494d-4ce2-a696-67faa02f4b01.png)
+<img src="https://user-images.githubusercontent.com/4084527/163660713-dbfd8d37-494d-4ce2-a696-67faa02f4b01.png" width="500" />
 
 ## Share app to other user
 
@@ -93,15 +93,15 @@ You have two server-side option for each channel:
 - [capacitor-mute](https://github.com/riderx/capacitor-mute) - Detect if the mute switch is enabled/disabled on a device
 - [capacitor-native-audio](https://github.com/capacitor-community/native-audio) - Capacitor plugin for native audio engine.
 - [capacitor-native-biometric](https://github.com/epicshaggy/capacitor-native-biometric) - Use biometrics confirm device owner presence or authenticate users.
-- [capacitor-purchases](https://github.com/riderx/capacitor-purchases) - In-app Subscriptions Made Easy with RevenueCat sdk
+- [capacitor-purchases](https://github.com/riderx/capacitor-purchases) - In-app Subscriptions Made Easy with RevenueCat SDK
 - [capacitor-rate-app](https://github.com/Nodonisko/capacitor-rate-app) - Let users rate your app using native review app dialog for both Android and iOS.
 - [capacitor-screen-recorder](https://github.com/TeamMaestro/capacitor-video-recorder) - A video recording plugin for Capacitor that allows applications to use the native camera and microphone and display the recording interface either below or above their application.
 - [capacitor-updater](https://github.com/riderx/capacitor-updater) - OTA update for capacitor
 
-⚠️ All other Native API you use who are not in this list will raise error.
+>⚠️ All other Native API you use who are not in this list will raise error.
 
 
-💡 If you need a capacitor plugin to test your app open issue in [GitHub](https://github.com/Cap-go/capgo) I will add it to the next build.
+>💡 If you need a capacitor plugin to test your app open issue in [GitHub](https://github.com/Cap-go/capgo) I will add it to the next build.
 
 
-⛔ Cordova plugin are not supported in sandbox test app
+>⛔ Cordova plugin are not supported in sandbox test app
