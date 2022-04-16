@@ -18,7 +18,7 @@ CapacitorUpdater: {
 },
 ```
 
-⚠️ If you were using your own server, with `autoUpdateURL`, I will upgrade this guide soon for you.
+> ⚠️ If you were using your own server, with `autoUpdateURL`, I will upgrade this guide soon for you.
 Meanwhile, have a look at the new upload option `external` who allow you to send only the link of your zip, not the code in Capgo cloud.
 This has been made for companies with strict privacy policy.
 In external mode, the code will never land to Capgo server, we just store the URL and send it to device, they will direct download it.
@@ -31,12 +31,12 @@ These settings are added back to the web interface:
 - disable revert under native 
 - disable update above major
 
-⚠️ They will become true by default for all channel
+> ⚠️ They will become true by default for all channel
 
 
 This will also remove the need to update often the plugin, most update will be done server side, and you will get it without any change in your side.
 
-⚠️ Reset when update become default, so if you prefer not to remove all download version when update from the store, do this:
+> ⚠️ Reset when update become default, so if you prefer not to remove all download version when update from the store, do this:
 
 
 ```jsx
