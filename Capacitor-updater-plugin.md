@@ -1,7 +1,7 @@
 ## Install
 
 ```bash
-npm install capacitor-updater
+npm install @capgo/capacitor-updater
 npx cap sync
 ```
 
@@ -14,7 +14,7 @@ Then reload the view when user is away.
 You can list the version and manage it with the command below.
 
 ```tsx
-  import { CapacitorUpdater } from 'capacitor-updater'
+  import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater'
   import { SplashScreen } from '@capacitor/splash-screen'
   import { App } from '@capacitor/app'
 
@@ -22,7 +22,7 @@ You can list the version and manage it with the command below.
   App.addListener('appStateChange', async(state) => {
       if (state.isActive) {
         // Do the download during user active app time to prevent failed download
-        data = await CapacitorUpdater.download({
+        data = await CapgoCapacitorUpdater.download({
         url: 'https://github.com/Cap-go/demo-app/releases/download/0.0.2/dist.zip',
         })
       }
@@ -30,7 +30,7 @@ You can list the version and manage it with the command below.
         // Do the switch when user leave app
         SplashScreen.show()
         try {
-          await CapacitorUpdater.set(data)
+          await CapgoCapacitorUpdater.set(data)
         } catch (err) {
           console.log(err)
           SplashScreen.hide() // in case the set fail, otherwise the new app will have to hide it
@@ -40,12 +40,12 @@ You can list the version and manage it with the command below.
 
   // or do it when click on button
   const updateNow = async () => {
-    const version = await CapacitorUpdater.download({
+    const version = await CapgoCapacitorUpdater.download({
       url: 'https://github.com/Cap-go/demo-app/releases/download/0.0.2/dist.zip',
     })
     // show the splashscreen to let the update happen
     SplashScreen.show()
-    await CapacitorUpdater.set(version)
+    await CapgoCapacitorUpdater.set(version)
     SplashScreen.hide() // in case the set fail, otherwise the new app will have to hide it
   }
 ```
@@ -102,7 +102,7 @@ Download a new version from the provided URL, it should be a zip file, with file
 set(options: { version: string; versionName?: string; }) => Promise<void>
 ```
 
-Set version as current version, set will return an error if there are is no index.html file inside the version folder. `versionName` is optional and it's a custom value that will be saved for you
+Set version as current version, set will return an error if there are is no index.html file inside the version folder. `versionName` is optional, and it's a custom value that will be saved for you
 
 | Param         | Type                                                    |
 | ------------- | ------------------------------------------------------- |
@@ -382,9 +382,9 @@ Do not password encrypt this file, or it will fail to unpack.
 ### Listen to download events
 
 ```javascript
-  import { CapacitorUpdater } from 'capacitor-updater';
+  import { CapgoCapacitorUpdater } from '@capgo/capacitor-updater';
 
-CapacitorUpdater.addListener('download', (info: any) => {
+CapgoCapacitorUpdater.addListener('download', (info: any) => {
   console.log('download was fired', info.percent);
 });
 ```
@@ -401,7 +401,7 @@ constructor(
   ...
   private ngZone: NgZone
   ...) {
-	CapacitorUpdater.addListener("download", (state: DownloadEvent) => {
+	CapgoCapacitorUpdater.addListener("download", (state: DownloadEvent) => {
 	      this.ngZone.run(() => {
 	        this.updatingDownloadProgress = state.percent; 
 	      });
@@ -439,7 +439,7 @@ If you want to send data to your server instead, change the config below:
 	"appId": "**.***.**",
 	"appName": "Name",
 	"plugins": {
-		"CapacitorUpdater": {
+		"CapgoCapacitorUpdater": {
 			"statsUrl": "YOUR_URL"
 		}
 	}
