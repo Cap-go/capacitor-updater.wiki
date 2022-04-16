@@ -69,126 +69,296 @@ To fix that, use auto-update.
 - `versionName()`
 - `notifyAppReady()`
 
-### **download(...)**
+### download(...)
 
-`download(options: { url: string; }) => Promise<{ version: string; }>`
+```typescript
+download(options: { url: string; }) => Promise<{ version: string; }>
+```
 
-download new version from URL, it should be a zip file, with files inside or with a unique folder inside with all your files
+Download a new version from the provided URL, it should be a zip file, with files inside or with a unique folder inside with all your files
 
-  ⛔ If the download folder in not as it should (multiple folder or hidden or no index.html)
-  The download will silently fail, and you will refuse to set the version.
-  It will be improved in the future to explicitly fail
+| Param         | Type                          |
+| ------------- | ----------------------------- |
+| **`options`** | <code>{ url: string; }</code> |
 
- ⛔ URL should start with HTTPS.
- If you need HTTP, you need to configure your app for unsecure connection.
- ⇒ don’t do that  in production app
+**Returns:** <code>Promise&lt;{ version: string; }&gt;</code>
 
-For android: 
- [how-to-allow-all-network-connection-types-http-and-https-in-android-9-pie](https://stackoverflow.com/questions/51902629/how-to-allow-all-network-connection-types-http-and-https-in-android-9-pie)
-
-For IOS: [how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9)
+--------------------
 
 
+### set(...)
 
-| Param | Type |  |
-| --- | --- | --- |
-| options | { url: string; } |  |
+```typescript
+set(options: { version: string; versionName?: string; }) => Promise<void>
+```
 
-**Returns:** `Promise<{ version: string; }>`
+Set version as current version, set will return an error if there are is no index.html file inside the version folder. `versionName` is optional and it's a custom value that will be saved for you
 
----
+| Param         | Type                                                    |
+| ------------- | ------------------------------------------------------- |
+| **`options`** | <code>{ version: string; versionName?: string; }</code> |
 
-### **set(...)**
+--------------------
 
-`set(options: { version: string; versionName?: string; }) => Promise<void>`
 
-<aside>
-💡 On iOS, Apple don't allow you to show a message when the app is updated, so you can't show a progress bar.
+### getId()
 
-</aside>
+```typescript
+getId() => Promise<{ id: string; }>
+```
 
-Set version as current version, set will return error if there are no index.html file inside the version folder, versionName is optional, and it's a custom value who will be saved for you
+Get unique ID used to identify device into auto update server
 
-| Param | Type |
-| --- | --- |
-| options | { version: string; versionName?: string; } |
+**Returns:** <code>Promise&lt;{ id: string; }&gt;</code>
 
----
+--------------------
 
-### **delete(...)**
 
-`delete(options: { version: string; }) => Promise<void>`
+### delete(...)
 
-delete version in storage
+```typescript
+delete(options: { version: string; }) => Promise<void>
+```
 
-| Param | Type |
-| --- | --- |
-| options | { version: string; } |
+Delete version in storage
 
----
+| Param         | Type                              |
+| ------------- | --------------------------------- |
+| **`options`** | <code>{ version: string; }</code> |
 
-### **list()**
+--------------------
 
-`list() => Promise<{ versions: string[]; }>`
 
-get all available versions
+### list()
 
-**Returns:** `Promise<{ versions: string[]; }>`
+```typescript
+list() => Promise<{ versions: string[]; }>
+```
 
----
+Get all available versions
 
-### **reset()**
+**Returns:** <code>Promise&lt;{ versions: string[]; }&gt;</code>
 
-`reset() => Promise<void>`
+--------------------
 
-set the original version (the one sent to Apple Store / Google Play Store) as current version
 
----
+### reset(...)
 
-### **current()**
+```typescript
+reset(options?: { toAutoUpdate?: boolean | undefined; } | undefined) => Promise<void>
+```
 
-`current() => Promise<{ current: string; }>`
+Set the `builtin` version (the one sent to Apple store / Google play store ) as current version
 
-get the current version, if none are set it return 'default'
+| Param         | Type                                     |
+| ------------- | ---------------------------------------- |
+| **`options`** | <code>{ toAutoUpdate?: boolean; }</code> |
 
-**Returns:** `Promise<{ current: string; }>`
+--------------------
 
-Live update capability are coming soon
 
-### **reload()**
+### current()
 
-`reload() => Promise<void>`
+```typescript
+current() => Promise<{ current: string; currentNative: string; }>
+```
 
-reload the view
+Get the current version, if none are set it returns `builtin`, currentNative is the original version install on the device
 
----
+**Returns:** <code>Promise&lt;{ current: string; currentNative: string; }&gt;</code>
 
-### **versionName()**
+--------------------
 
-`versionName() => Promise<{ versionName: string; }>`
+
+### reload()
+
+```typescript
+reload() => Promise<void>
+```
+
+Reload the view
+
+--------------------
+
+
+### versionName()
+
+```typescript
+versionName() => Promise<{ versionName: string; }>
+```
 
 Get the version name, if it was set during the set phase
 
-**Returns:** `Promise<{ versionName: string; }>`
+**Returns:** <code>Promise&lt;{ versionName: string; }&gt;</code>
 
-### **notifyAppReady()**
+--------------------
 
-`notifyAppReady() => Promise<void>`
 
-notify native plugin that the update is working, only in auto-update
+### notifyAppReady()
 
-### delayUpdate**()**
+```typescript
+notifyAppReady() => Promise<void>
+```
 
-delayUpdate`() => Promise<void>`
+Notify native plugin that the update is working, only in auto-update
 
-skip update in the next app backgrounding, only in auto-update
+--------------------
 
-### cancelDelay**()**
 
-cancelDelay`() => Promise<void>`
+### delayUpdate()
 
-let update in the next app backgrounding happen, only in auto-update
+```typescript
+delayUpdate() => Promise<void>
+```
 
+Skip updates in the next time the app goes into the background, only in auto-update
+
+--------------------
+
+
+### cancelDelay()
+
+```typescript
+cancelDelay() => Promise<void>
+```
+
+allow update in the next time the app goes into the background, only in auto-update
+
+--------------------
+
+
+### addListener('download', ...)
+
+```typescript
+addListener(eventName: 'download', listenerFunc: DownloadChangeListener) => Promise<PluginListenerHandle> & PluginListenerHandle
+```
+
+Listen for download event in the App, let you know when the download is started, loading and finished
+
+| Param              | Type                                                                      |
+| ------------------ | ------------------------------------------------------------------------- |
+| **`eventName`**    | <code>'download'</code>                                                   |
+| **`listenerFunc`** | <code><a href="#downloadchangelistener">DownloadChangeListener</a></code> |
+
+**Returns:** <code>Promise&lt;<a href="#pluginlistenerhandle">PluginListenerHandle</a>&gt; & <a href="#pluginlistenerhandle">PluginListenerHandle</a></code>
+
+**Since:** 2.0.11
+
+--------------------
+
+
+### addListener('majorAvailable', ...)
+
+```typescript
+addListener(eventName: 'majorAvailable', listenerFunc: MajorAvailableListener) => Promise<PluginListenerHandle> & PluginListenerHandle
+```
+
+Listen for Major update event in the App, let you know when major update is blocked by setting disableAutoUpdateBreaking
+
+| Param              | Type                                                                      |
+| ------------------ | ------------------------------------------------------------------------- |
+| **`eventName`**    | <code>'majorAvailable'</code>                                             |
+| **`listenerFunc`** | <code><a href="#majoravailablelistener">MajorAvailableListener</a></code> |
+
+**Returns:** <code>Promise&lt;<a href="#pluginlistenerhandle">PluginListenerHandle</a>&gt; & <a href="#pluginlistenerhandle">PluginListenerHandle</a></code>
+
+**Since:** 2.3.0
+
+--------------------
+
+
+### addListener('updateAvailable', ...)
+
+```typescript
+addListener(eventName: 'updateAvailable', listenerFunc: UpdateAvailableListener) => Promise<PluginListenerHandle> & PluginListenerHandle
+```
+
+Listen for update event in the App, let you know when update is ready to install at next app start
+
+| Param              | Type                                                                        |
+| ------------------ | --------------------------------------------------------------------------- |
+| **`eventName`**    | <code>'updateAvailable'</code>                                              |
+| **`listenerFunc`** | <code><a href="#updateavailablelistener">UpdateAvailableListener</a></code> |
+
+**Returns:** <code>Promise&lt;<a href="#pluginlistenerhandle">PluginListenerHandle</a>&gt; & <a href="#pluginlistenerhandle">PluginListenerHandle</a></code>
+
+**Since:** 2.3.0
+
+--------------------
+
+
+### addListener(string, ...)
+
+```typescript
+addListener(eventName: string, listenerFunc: (...args: any[]) => any) => Promise<PluginListenerHandle>
+```
+
+| Param              | Type                                    |
+| ------------------ | --------------------------------------- |
+| **`eventName`**    | <code>string</code>                     |
+| **`listenerFunc`** | <code>(...args: any[]) =&gt; any</code> |
+
+**Returns:** <code>Promise&lt;<a href="#pluginlistenerhandle">PluginListenerHandle</a>&gt;</code>
+
+--------------------
+
+
+### removeAllListeners()
+
+```typescript
+removeAllListeners() => Promise<void>
+```
+
+--------------------
+
+
+### Interfaces
+
+
+#### PluginListenerHandle
+
+| Prop         | Type                                      |
+| ------------ | ----------------------------------------- |
+| **`remove`** | <code>() =&gt; Promise&lt;void&gt;</code> |
+
+
+#### DownloadEvent
+
+| Prop          | Type                | Description                                    | Since  |
+| ------------- | ------------------- | ---------------------------------------------- | ------ |
+| **`percent`** | <code>number</code> | Current status of download, between 0 and 100. | 2.0.11 |
+
+
+#### MajorAvailableEvent
+
+| Prop          | Type                | Description                                 | Since |
+| ------------- | ------------------- | ------------------------------------------- | ----- |
+| **`version`** | <code>string</code> | Emit when a new major version is available. | 2.3.0 |
+
+
+#### UpdateAvailableEvent
+
+| Prop          | Type                | Description                          | Since |
+| ------------- | ------------------- | ------------------------------------ | ----- |
+| **`version`** | <code>string</code> | Emit when a new update is available. | 3.0.0 |
+
+
+### Type Aliases
+
+
+#### DownloadChangeListener
+
+<code>(state: <a href="#downloadevent">DownloadEvent</a>): void</code>
+
+
+#### MajorAvailableListener
+
+<code>(state: <a href="#majoravailableevent">MajorAvailableEvent</a>): void</code>
+
+
+#### UpdateAvailableListener
+
+<code>(state: <a href="#updateavailableevent">UpdateAvailableEvent</a>): void</code>
 ## Package
 
 Whatever you choose to name the file you download from your release/update server URL, the zip file should contain the full contents of your production Capacitor build output folder, usually ``{project directory}/dist/`` or ``{project directory}/www/``. 
@@ -199,20 +369,17 @@ Do not password encrypt this file, or it will fail to unpack.
 
 ## Download events
 
-**Listen to download events**
+### Listen to download events
 
-<aside>
-💡 On iOS, Apple doesn't allow you to show a message when the app is updated, so you can't show a progress bar.
-
-</aside>
-
-```jsx
-import { CapacitorUpdater } from 'capacitor-updater';
+```javascript
+  import { CapacitorUpdater } from 'capacitor-updater';
 
 CapacitorUpdater.addListener('download', (info: any) => {
   console.log('download was fired', info.percent);
 });
 ```
+
+On iOS, Apple don't allow you to show a message when the app is updated, so you can't show a progress bar.
 
 ### Angular specific
 
