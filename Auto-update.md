@@ -13,14 +13,11 @@ The recommended usage is to use our current **free** update server,
 
 you can register there
 
-[](https://capgo.app)
+[Register](https://capgo.app)
 
 The server is super simple but allow you to manage channel and version.
 
-<aside>
-💡 Documentation for self-host server will come, current focus is on Cloud solution
-
-</aside>
+>💡 Documentation for self-host server will come, current focus is on Cloud solution
 
 ### Config
 
@@ -82,7 +79,7 @@ To have more control over auto-update system, I added 1 settings to allow you:
 
 - `resetWhenUpdate` : When store update happen, force reset to native version
 
-You have also other config available only on the [webapp()
+You have also other config available only on the [web app](https://web.capgo.app/login)
 
 To configure the plugin, use these settings:
 
