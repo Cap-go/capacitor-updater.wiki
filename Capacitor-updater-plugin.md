@@ -457,6 +457,9 @@ Keep in mind, statistic are made private friendly and help me to understand how 
 
 ### Demo app for manual update
 
-[demo_cap_updater.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e5beb0b2-d849-4218-b230-2f46970968c7/demo_cap_updater.mov)
+
+https://user-images.githubusercontent.com/4084527/163661164-c0f7c441-ecdd-42b5-89f1-46656ff18f8c.mp4
+
+
 
 [GitHub - Cap-go/demo-app: demo app with manual and auto mode](https://github.com/Cap-go/demo-app)
