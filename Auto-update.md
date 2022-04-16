@@ -39,14 +39,13 @@ After install capacitor-updater to your project, add this to your config:
 	"appName": "Name",
 	"plugins": {
 		"CapacitorUpdater": {
-			"autoUpdateUrl": "https://capgo.app/api/latest?appid=**.****.***&channel=dev"
+			"autoUpdate": true
 		}
 	}
 }
 ```
 
-`autoUpdateUrl` should be set with your own link
-
+`autoUpdate` will use data from your app to self identify into the Capgo server
 ### Validate version
 
 When auto-update is setup you have to send signal from JS that your app is alive
@@ -70,20 +69,20 @@ CapacitorUpdater.notifyAppReady()
 
 ### Dev flow
 
-When you develop, be sure to remove `autoUpdateUrl` from your config. Otherwise, you will not see your change.
+When you develop, be sure to remove `autoUpdate` from your config or set it to false. Otherwise, you will not see your change after app grounding.
 If you forget to do so, remove it and remove the app before building. Otherwise, you will stay stuck on the downloaded code.
 
- To upload version at each commit setup CI/CD with this guide
+To upload version at each commit setup CI/CD with this guide
 
-[Automatic build and release with Github actions](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
+[Automatic build and release with GitHub actions](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
 
 ## Advanced settings
 
-To have more control over auto-update system, I added 2 settings to allow you:
+To have more control over auto-update system, I added 1 settings to allow you:
 
-- `disableAutoUpdateUnderNative`: Disallow the app to self downgrade under the native app version
-- `disableAutoUpdateBreaking`: Disallow the app to self upgrade to a major
 - `resetWhenUpdate` : When store update happen, force reset to native version
+
+You have also other config available only on the [webapp()
 
 To configure the plugin, use these settings:
 
@@ -95,8 +94,6 @@ To configure the plugin, use these settings:
 	"plugins": {
 		"CapacitorUpdater": {
 			"autoUpdateUrl": "https://capgo.app/api/latest?appid=**.****.***&channel=dev",
-			"disableAutoUpdateUnderNative": true,
-			"disableAutoUpdateBreaking": true,
 			"resetWhenUpdate": true
 		}
 	}
