@@ -65,9 +65,8 @@ Before using the CLI, you should register here : [https://web.capgo.app/registe
 
 [Capgo CLI](https://github.com/Cap-go/capacitor-updater/wiki/Capgo-CLI)
 
-[Capgo App](https://github.com/Cap-go/capacitor-updater/wiki/Capgo-App)
-
 [Auto-update](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update)
+
 
 [Auto-update on premise](https://github.com/Cap-go/capacitor-updater/wiki/Auto-update-on-premise)
 
