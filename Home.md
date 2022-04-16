@@ -63,7 +63,7 @@ Before using the CLI, you should register here : [https://web.capgo.app/registe
 
 ## Documentation
 
-[Capgo CLI](https://www.notion.so/Capgo-CLI-f5919f0578cf4643ac0a20f3a7718b57)
+[Capgo CLI](https://github.com/Cap-go/capacitor-updater/wiki/Capgo-CLI)
 
 [Capgo App](https://www.notion.so/Capgo-App-efa64fd5345749fcaddc53b02ffccd88)
 
