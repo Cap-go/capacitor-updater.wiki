@@ -1,4 +1,6 @@
-This documentation will explain how to upgrade to the version 3 of auto-update
+This documentation will explain how to upgrade to the version 3 of auto-update.
+
+First migrate to the last tooling:
 
 ```bash
 npm remove -g capgo
@@ -16,9 +18,11 @@ CapacitorUpdater: {
 },
 ```
 
-⚠️ If you were using your own server, with `autoUpdateURL` it's more complicated, I will upgrade this guide soon for you.
+⚠️ If you were using your own server, with `autoUpdateURL`, I will upgrade this guide soon for you.
 Meanwhile, have a look at the new upload option `external` who allow you to send only the link of your zip, not the code in Capgo cloud.
-
+This has been made for companies with strict privacy policy.
+In external mode, the code will never land to Capgo server, we just store the URL and send it to device, they will direct download it.
+In the standard way, the code is zipped and stored in our server, but we will never open it or use it either.
 
 All configuration become server side for auto-update, to give you more control on how you send an update to users.
 
