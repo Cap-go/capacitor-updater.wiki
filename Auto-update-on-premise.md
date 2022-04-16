@@ -1,11 +1,17 @@
 This documentation will explain how to run your own auto-update server.
 
 # Before star
+
 If you use this work on your own, I couldn't suggest you more to support my work thought [this](https://github.com/sponsors/riderx).
+
 I made a big bet to open source all the precious code I built here.
+
 I could have kept it for myself and put a high ticket price.
+
 I want to focus on Capgo tooling, and make it an open and transparent business.
+
 I do think it would make our world a better place by opening instead of fighting and hiding.
+
 But to make it possible, it is necessary for all of us to do our part, including you 🥹.
 
 Capgo offer can't suit you, then put your own price and back a bootstrapped Maker 
