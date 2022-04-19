@@ -1,4 +1,7 @@
-The goal of the Capgo app is to help you manage your app and test them directly in your phone.
+Capgo sandbox app goal:
+- Manage your version and channel
+- test versions directly in it.
+- allow other teammates to test versions
 
 It’s the same code as the website.
 
