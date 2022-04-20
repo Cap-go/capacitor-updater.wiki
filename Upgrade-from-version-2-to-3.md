@@ -62,3 +62,12 @@ This will also remove the need to update often the plugin, most update will be d
 ```
 
 For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
+
+Lastly, update all your import in JS from:
+```
+import { CapacitorUpdater } from 'capacitor-updater'
+```
+to
+```
+import { CapacitorUpdater } from '@capgo/capacitor-updater'
+```
