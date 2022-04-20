@@ -71,3 +71,5 @@ to
 ```
 import { CapacitorUpdater } from '@capgo/capacitor-updater'
 ```
+Then build your code again `npm run build` and copy assets again `npx cap copy`.
+You should be able now to test the last auto-update system
