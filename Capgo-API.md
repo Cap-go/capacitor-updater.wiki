@@ -18,7 +18,7 @@ interface ChannelSet {
 ```
 
 receive this:
-```
+```javascript
 { status: 'ok' }
 ```
 
@@ -26,7 +26,7 @@ receive this:
 GET  `https://capgo.app/api/version`
 
 Send `appid` as URL parameter and receive array of channel:
-```typescript
+```javascript
 {
     id: number;
     created_at: string;
@@ -41,7 +41,7 @@ Send `appid` as URL parameter and receive array of channel:
 }[]
 ```
 and optionally `channel` name as URL parameter to receive one:
-```typescript
+```javascript
 {
     id: number;
     created_at: string;
@@ -72,13 +72,13 @@ interface DeviceLink {
 ```
 
 receive this:
-```
+```javascript
 { status: 'ok' }
 ```
 GET  `https://capgo.app/api/device`
 
 Send `appid` as URL parameter and receive array of channel:
-```typescript
+```javascript
 {
     created_at?: string | undefined;
     updated_at?: string | undefined;
@@ -91,7 +91,7 @@ Send `appid` as URL parameter and receive array of channel:
 }[]
 ```
 and optionally `channel` name as URL parameter to receive one:
-```typescript
+```javascript
 {
     created_at?: string | undefined;
     updated_at?: string | undefined;
