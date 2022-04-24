@@ -4,10 +4,10 @@ This is the documentation of the backend API of Capgo cloud
 You can access to the API you need to add in the headers your API key as `authorization`
 you get it [there](https://web.capgo.app/app/apikeys)
 
-# Versions
-This endpoint allows you to check and modify all available version of your app
+# Channels
+This endpoint allows you to check and modify all available Channels of your app
 
-POST `https://capgo.app/api/version`
+POST `https://capgo.app/api/channels`
 
 Send this
 ```typescript
@@ -25,7 +25,7 @@ receive this:
 ```
 
 
-GET  `https://capgo.app/api/version`
+GET  `https://capgo.app/api/channels`
 
 Send `appid` as URL parameter and receive array of channel:
 ```javascript
