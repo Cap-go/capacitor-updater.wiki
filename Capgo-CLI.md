@@ -17,6 +17,12 @@ All command should be run in your app folder with capacitor project inited. See 
 
 > 💡 All option will be guessed in your config if not provided
 
+Optionally, you can give:
+
+- `[appId]` your app ID the format `com.test.app` is explained **[here](https://capacitorjs.com/docs/cli/init)**
+- icon with `-icon /path/to/my/icon` to have a custom icon in the list
+- name with `-name test` to have a custom name in the list
+
 Example of capacitor.config.json for appId and AppName, the icon is guess in the resources folder
 ```
 {
@@ -25,11 +31,6 @@ Example of capacitor.config.json for appId and AppName, the icon is guess in the
   "webDir": 'dist',
 }
 ```
-Optionally, you can give:
-
-- `[appId]` your app ID the format `com.test.app` is explained **[here](https://capacitorjs.com/docs/cli/init)**
-- icon with `-icon /path/to/my/icon` to have a custom icon in the list
-- name with `-name test` to have a custom name in the list
 
 ### Upload **version to Cloud**
 
