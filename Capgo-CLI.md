@@ -17,6 +17,14 @@ All command should be run in your app folder with capacitor project inited. See 
 
 > 💡 All option will be guessed in your config if not provided
 
+Example of capacitor.config.json for appId and AppName, the icon is guess in the resources folder
+```
+{
+  "appId": 'ee.forgr.capacitor_go',
+  "appName": 'Capgo',
+  "webDir": 'dist',
+}
+```
 Optionally, you can give:
 
 - `[appId]` your app ID the format `com.test.app` is explained **[here](https://capacitorjs.com/docs/cli/init)**
@@ -31,10 +39,16 @@ Optionally, you can give:
 
 - `[appId]` is your app ID the format is explained **[here](https://capacitorjs.com/docs/cli/init)**
 - icon with `-path ./www` to send your code to the cloud
-- channel with `-channel prod` to link this version to channel
-- version with `-version 1.0.0` to choose the version number, if not provided it use the one in the package.json
+- channel with `-channel prod` to link this version to channel by default, it's `dev`
+- version with `-version 1.0.0` to choose the version number, if not provided it use the one in the `package.json`
 - external zip link with `-external` to use zipped version from external storage, it should be a zip URL in HTTPS
 
+Example of package.json for version
+```
+{
+ "version": "1.0.2"
+}
+```
 
 > ⛔ Version should be greater than “0.0.0”
 
