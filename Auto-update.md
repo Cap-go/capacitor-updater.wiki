@@ -11,9 +11,7 @@ npx cap sync
 
 The recommended usage is to use our current update server
 
-you can register there
-
-[Register](https://capgo.app)
+Click on [register](https://capgo.app) to create your account
 
 The server is super simple but allow you to manage channel and version.
 
