@@ -3,10 +3,13 @@
 ```bash
 npm i -g capgo/cli
 ```
+or with `npx @capgo/cli`
 
 ## Usage
 
-All command should be run in your app folder with capacitor project inited. See below
+
+
+All command should be run in your app folder with capacitor project ignited. See below
 
 [Capacitor: Cross-platform native runtime for web apps](https://capacitorjs.com/docs/getting-started)
 
