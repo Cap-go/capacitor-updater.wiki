@@ -2,10 +2,13 @@ You are many to wonder if this plugin will be available in Cordova.
 
 I have stared R&D repository for that, but it's a huge work.
 
-What i know is, i can do it. i have to read all the code of Cordova codebase as I did for capacitor to understand how to make it work.
+# Problems
 
-The Android version is easier to do since both use java, but iOS need a full rewrite Swift it's still not well-supported in Cordova.
+I know I can do it. For that, I have to read all the code of Cordova codebase as I did for Capacitor, to understand how to make it work.
 
+The Android version is easier to do since both use java, but iOS need a full rewrite, Swift it's still not well-supported in Cordova.
+
+# Solution
 We have many solutions to solve that :
 
 - [Support me](https://github.com/sponsors/riderx) on GitHub and I can prioritize that. This will need at least 1 month of work. 
