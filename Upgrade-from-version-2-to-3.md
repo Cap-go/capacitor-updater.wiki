@@ -1,6 +1,6 @@
 This documentation will explain how to upgrade to the version 3 of auto-update.
 
-First migrate to the last tooling:
+# First migrate to the last tooling:
 
 ```bash
 npm remove -g capgo
@@ -11,7 +11,7 @@ npm i @capgo/capacitor-updater
 npx cap sync
 ```
 
-Remove all your previous config:
+# Remove all your previous config:
 ```json
 {
   CapacitorUpdater: {
@@ -36,7 +36,7 @@ In external mode, the code will never land to Capgo server, we just store the UR
 In the standard way, the code is zipped and stored in our server, but we will never open it or use it either.
 
 
-
+# What change
 All configuration become server side for auto-update, to give you more control on how you send an update to users.
 
 That will allow us to revert, AB test, partial deploy or even deploy just to one user!
@@ -61,8 +61,7 @@ This will also remove the need to update often the plugin, most update will be d
 }
 ```
 
-For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
-
+# Update your code
 Lastly, update all your import in JS from:
 ```
 import { CapacitorUpdater } from 'capacitor-updater'
@@ -75,6 +74,10 @@ Then build your code again `npm run build` and copy assets again `npx cap copy`.
 
 You should be able now to test the last auto-update system
 
-Common problems:
+# Future evolution
+
+For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
+
+# Common problems:
 
 - Build problem after upgrade: if you have already opened the source code of the plugin in Android studio or Xcode, sometimes the sync don't remove them, that the cause of the issue. Open the native IDE and remove `capacitor-updater` by hands and do `npx cap sync` this should solve
