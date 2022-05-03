@@ -9,13 +9,15 @@ npx cap sync
 
 ## Intro
 
-The recommended usage is to use our current **free** update server,
+The recommended usage is to use our current update server
 
 you can register there
 
 [Register](https://capgo.app)
 
 The server is super simple but allow you to manage channel and version.
+
+The only restriction is to use [semver](https://semver.org/) in your `package.json` and in iOS and Android
 
 >💡 Documentation for self-host server will come, current focus is on Cloud solution
 
