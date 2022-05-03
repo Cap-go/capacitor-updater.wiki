@@ -74,3 +74,7 @@ import { CapacitorUpdater } from '@capgo/capacitor-updater'
 Then build your code again `npm run build` and copy assets again `npx cap copy`.
 
 You should be able now to test the last auto-update system
+
+Common problems:
+
+- Build problem after upgrade: if you have already opened the source code of the plugin in Android studio or Xcode, sometimes the sync don't remove them, that the cause of the issue. Open the native IDE and remove `capacitor-updater` by hands and do `npx cap sync` this should solve
