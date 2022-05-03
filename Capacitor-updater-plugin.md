@@ -409,7 +409,7 @@ constructor(
 }
 ```
 
-### Dev flow
+## Dev flow
 
 When you develop, be sure to remove the app from the device. Otherwise, you will not see your change.
 Otherwise, you will stay stuck on the downloaded code.
@@ -462,7 +462,7 @@ What your server will receive is :
 You can also totally disable it, with empty string.
 Keep in mind, statistic are made private friendly and help me to understand how people use the plugin, to resolve issue and improve it.
 
-### Demo app for manual update
+## Demo app for manual update
 
 
 https://user-images.githubusercontent.com/4084527/163661164-c0f7c441-ecdd-42b5-89f1-46656ff18f8c.mp4
