@@ -417,6 +417,22 @@ Otherwise, you will stay stuck on the downloaded code.
 > I’m looking for a better solution, detect we are in dev is difficult and know when reset or not
 > 
 
+## Settings
+
+After install capacitor-updater to your project, you can configure some behavior:
+- resetWhenUpdate set it false to disable the reset version when update
+```
+{
+	"appId": "**.***.**",
+	"appName": "Name",
+	"plugins": {
+		"CapacitorUpdater": {
+			"resetWhenUpdate": false
+		}
+	}
+}
+```
+
 ## Auto-updates
 
 This is a different section in the doc, click here to access:
