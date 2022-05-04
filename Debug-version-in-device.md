@@ -8,6 +8,13 @@ To achieve this, connect your device to your Mac and select Window > Devices in 
 
 ![image](https://user-images.githubusercontent.com/4084527/166708589-8d500351-e140-41c3-bea2-a037fe35243e.png)
 
+Then you will find version in 2 folders:
+
+`library/NoCloud/ionic_built_snapshots` who is necessary after app reboot
+
+and `documents/versions` for hot reload 
+
+
 # Android
 
 To debug on Android, you just need to access the device from Android Studio:
@@ -22,7 +29,7 @@ Device File Explorer button in the tool window bar to open
   file to open it in Android Studio.
 
   Android Studio saves files you open
-  this way in a temporary directory outside of your project. If you make
+  this way in a temporary directory outside your project. If you make
   modifications to a file you opened using the Device File Explorer, and would
   like to save your changes back to the device, you must manually upload the
   modified version of the file to the device.
@@ -32,4 +39,7 @@ Device File Explorer button in the tool window bar to open
 When exploring a device's files, the following directories are particularly useful:
 
 data/data/app_name/
-Contains data files for your app stored on internal storage
+
+Then Find the `versions` folder to see all the folder versions
+
+on android only one folder is enough
