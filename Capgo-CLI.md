@@ -46,6 +46,9 @@ Optionally, you can give:
 - channel with `-channel prod` to link this version to channel by default, it's `dev`
 - version with `-version 1.0.0` to choose the version number, if not provided it use the one in the `package.json`
 - external zip link with `-external` to use zipped version from external storage, it should be a zip URL in HTTPS
+> ⭐️ External option help to unlock 2 cases: `corporate with privacy concern`, don't send the code to a third part and `app bigger than 30 mbs`. With this setting capgo store only the link to the zip and send the link to all app
+
+> 👀 Capgo cloud never look of what is in the link (for externa option), or in the code when stored. This will be write in the privacy policy, i have to ask a lawyer to make it clear in legal point of view.
 
 Example of package.json for version
 ```
