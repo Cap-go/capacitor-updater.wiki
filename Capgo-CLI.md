@@ -96,7 +96,7 @@ Optionally, you can give:
 
 To automate your work, I recommend you make GitHub action do the job of pushing to our server 
 
-GitHub action example
+[GitHub action tutorial](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
 
 ### Our demo app
 
