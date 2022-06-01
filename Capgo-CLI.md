@@ -82,6 +82,16 @@ Optionally, you can give:
 
 `[appId]` your app ID present in the Cloud
 
+### **Login to Cloud**
+
+`capgo login [apikey]` 
+
+This method is here to remember the apikey for you.
+
+Optionally, you can give:
+
+`--local` This will store your login in the local repo and git ignore it.
+
 ## Ci integration
 
 To automate your work, I recommend you make GitHub action do the job of pushing to our server 
