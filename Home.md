@@ -97,9 +97,9 @@ Build your own logic in JavaScript
 
 # Open source
 
-Everything is open source and under the AGPL-3.0 License.
+Everything is open source and under the LGPL-3.0 License.
 
-> 💡 AGPL-3.0 mean if someone modify the code of the project, it’s mandatory to publish it, in open-source with same licensing.
+> 💡 LGPL-3.0 mean if someone modify the code of the project, it’s mandatory to publish it, in open-source with same licensing.
 If you use the code without modification, that doesn’t concern you. 
 See issue below for more details :
 https://github.com/Cap-go/capacitor-updater/issues/7
