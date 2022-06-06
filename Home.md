@@ -97,7 +97,7 @@ Build your own logic in JavaScript
 
 # Open source
 
-The plugin and the back-end are open source and under the LGPL-3.0 License for the plugin and A-GPL License for the back-end.
+The plugin and the back-end are open source and under the LGPL-3.0 License for the plugin and AGPL-3.0 License for the back-end.
 
 > 💡 LGPL-3.0 mean if someone modify the code of the project, it’s mandatory to publish it, in open-source with same licensing.
 If you use the code without modification, that doesn’t concern you. 
