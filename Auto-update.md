@@ -19,6 +19,8 @@ The only restriction is to use [semver](https://semver.org/) in your `package.js
 
 >💡 Documentation for self-host server will come, current focus is on Cloud solution
 
+>ℹ️ You can use Capgo Cloud without sending your code to our server. If that not allowed by your company 
+
 ### Config
 
 Follow the documentation to upload your first version to the server here:
