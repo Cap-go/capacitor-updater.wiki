@@ -54,7 +54,7 @@ with this data if update is necessary:
 }
 ```
 
-The plugin compares the version returned to his local one, if different it starts to download at the URL.
+In Auto-update the server should do the work of compares the version and return the right one, if returned the plugin, start the download process.
 
 If you add "message" key, the version will not be set and the message will be display in logs instead.
 
