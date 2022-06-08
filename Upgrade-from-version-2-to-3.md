@@ -74,6 +74,16 @@ Then build your code again `npm run build` and copy assets again `npx cap copy`.
 
 You should be able now to test the last auto-update system
 
+Send your version with:
+```
+npx @capgo/cli@latest upload
+```
+instead of
+```
+npx capgo upload
+```
+
+
 # Future evolution
 
 For now only the first public channel is in use, in the future public will change to something related to AB test, if more than one is set.
