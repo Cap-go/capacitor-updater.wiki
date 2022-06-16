@@ -77,6 +77,17 @@ To upload version at each commit setup CI/CD with this guide
 
 [Automatic build and release with GitHub actions](https://capgo.app/blog/automatic-build-and-release-with-github-actions)
 
+### Major Available event
+
+When `disableAutoUpdateBreaking` is true, you can listen to event to know when app refuse to do major braking update.
+
+```jsx
+import { CapacitorUpdater } from '@capgo/capacitor-updater';
+
+CapacitorUpdater.addListener('majorAvailable', (info: any) => {
+  console.log('majorAvailable was fired', info.version);
+});
+```
 ## Advanced settings
 
 To have more control over auto-update system, I added 1 settings to allow you:
@@ -99,16 +110,4 @@ To configure the plugin, use these settings:
 		}
 	}
 }
-```
-
-### Major Available event
-
-When `disableAutoUpdateBreaking` is true, you can listen to event to know when app refuse to do major braking update.
-
-```jsx
-import { CapacitorUpdater } from '@capgo/capacitor-updater';
-
-CapacitorUpdater.addListener('majorAvailable', (info: any) => {
-  console.log('majorAvailable was fired', info.version);
-});
 ```
