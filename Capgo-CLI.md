@@ -1,12 +1,4 @@
-## Install
-
-```bash
-npm i -g capgo/cli
-```
-or with `npx @capgo/cli`
-
 ## Usage
-
 
 
 All command should be run in your app folder with capacitor project ignited. See below
@@ -15,14 +7,14 @@ All command should be run in your app folder with capacitor project ignited. See
 
 ### **Login to Cloud**
 
-`capgo login [apikey]` 
+`npx @capgo/cli login [apikey]` 
 
 This method is here to remember the `apikey` for you.
 You can also use `--apikey=********` in every command to override it
 
 ### **Add app to Cloud**
 
-`capgo add [appId]` 
+`npx @capgo/cli add [appId]` 
 
 
 > 💡 All option will be guessed in your config if not provided
@@ -44,7 +36,7 @@ Example of capacitor.config.json for appId and AppName, the icon is guess in the
 
 ### Upload **version to Cloud**
 
-`capgo upload [appId]` 
+`npx @capgo/cli upload [appId]` 
 
 Optionally, you can give:
 
@@ -72,7 +64,7 @@ Example of package.json for version
 
 ### **Send version to Cloud channel**
 
-`capgo set [appId]` 
+`npx @capgo/cli set [appId]` 
 
 Optionally, you can give:
 
@@ -83,7 +75,7 @@ Optionally, you can give:
 
 ### **Delete package to Cloud**
 
-`capgo delete [appId]` 
+`npx @capgo/cli delete [appId]` 
 
 Optionally, you can give:
 
