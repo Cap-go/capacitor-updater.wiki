@@ -13,9 +13,16 @@ All command should be run in your app folder with capacitor project ignited. See
 
 [Capacitor: Cross-platform native runtime for web apps](https://capacitorjs.com/docs/getting-started)
 
+### **Login to Cloud**
+
+`capgo login [apikey]` 
+
+This method is here to remember the `apikey` for you.
+You can also use `--apikey=********` in every command to override it
+
 ### **Add app to Cloud**
 
-`capgo add [appId] --apikey=********` 
+`capgo add [appId]` 
 
 
 > 💡 All option will be guessed in your config if not provided
@@ -37,7 +44,7 @@ Example of capacitor.config.json for appId and AppName, the icon is guess in the
 
 ### Upload **version to Cloud**
 
-`capgo upload [appId] --apikey=********` 
+`capgo upload [appId]` 
 
 Optionally, you can give:
 
@@ -65,7 +72,7 @@ Example of package.json for version
 
 ### **Send version to Cloud channel**
 
-`capgo set [appId] --apikey=********` 
+`capgo set [appId]` 
 
 Optionally, you can give:
 
@@ -76,17 +83,11 @@ Optionally, you can give:
 
 ### **Delete package to Cloud**
 
-`capgo delete [appId] --apikey=********` 
+`capgo delete [appId]` 
 
 Optionally, you can give:
 
 `[appId]` your app ID present in the Cloud
-
-### **Login to Cloud**
-
-`capgo login [apikey]` 
-
-This method is here to remember the apikey for you.
 
 Optionally, you can give:
 
