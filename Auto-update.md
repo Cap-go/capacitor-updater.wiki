@@ -5,9 +5,9 @@ It allows developers to use capacitor-updater with auto-update mode link to Capg
 The only, thing you need to do before using Capgo auto-update is using https://semver.org/ for your app versioning.
 This is the convention it used to manage version. 
 This convention should be use in 3 files in your project:
-- __package.json__ in `version`
-- __android/app/build.gradle__ in `versionName`
-- __ios/App/App.xcodeproj/project.pbxproj__ in `CURRENT_PROJECT_VERSION`
+- `package.json` in __version__
+- `android/app/build.gradle` in __versionName__
+- `ios/App/App.xcodeproj/project.pbxproj` in __CURRENT_PROJECT_VERSION__
 
 
 ## Install
