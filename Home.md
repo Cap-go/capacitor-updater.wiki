@@ -104,6 +104,10 @@ If you use the code without modification, that doesn’t concern you.
 See issue below for more details :
 https://github.com/Cap-go/capacitor-updater/issues/7
 
+# know incompatibility 
+
+- when you develop if you use ionic live realod feature from the cli, it will override the plugin so you will never see your update. 
+
 # Last words
 
 If you use this work for free, I couldn't suggest you more to support my work [here](https://github.com/sponsors/riderx).
