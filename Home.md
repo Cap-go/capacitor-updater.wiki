@@ -107,6 +107,7 @@ https://github.com/Cap-go/capacitor-updater/issues/7
 # know incompatibility 
 
 - when you develop if you use ionic live realod feature from the cli, it will override the plugin so you will never see your update. 
+- same issue with quasar live reload
 
 # Last words
 
