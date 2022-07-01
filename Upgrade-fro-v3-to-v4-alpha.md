@@ -5,6 +5,10 @@ I discover the manual mode was very too manual and not safe to use, as example a
 
 Meanwhile, I took this as an opportunity to give more freedom to you, and remove all bad code I made. 
 
+# install
+
+`npm i @capgo/capacitor-updater@next`
+
 # Auto-update users cloud
 
 if you use the basic example in your app, you are safe to migrate to the new version, enjoy!
