@@ -48,3 +48,6 @@ interface BundleInfo {
 - `isAutoUpdateEnabled` method appear, to let you know if you are in auto-update context
 
 
+# Contributors
+[@lincolnthree](https://github.com/lincolnthree) Thank you so much for starting this work, it was impossible to make this update work without you.
+
