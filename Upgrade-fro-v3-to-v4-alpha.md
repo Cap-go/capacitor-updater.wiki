@@ -9,11 +9,11 @@ Meanwhile, I took this as an opportunity to give more freedom to you, and remove
 
 `npm i @capgo/capacitor-updater@next`
 
-# Auto-update users cloud
+# Auto-update cloud
 
 if you use the basic example in your app, you are safe to migrate to the new version, enjoy!
 
-# Auto-update users on-premise
+# Auto-update on-premise
 
 For you, still simple, the changes are the name of setting `autoUpdateUrl` and the change from `get` to `post`
 
