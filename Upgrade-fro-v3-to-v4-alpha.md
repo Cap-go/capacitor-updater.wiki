@@ -13,7 +13,7 @@ Meanwhile, I took this as an opportunity to give more freedom to you, and remove
 
 if you use the basic example in your app, you are safe to migrate to the new version, enjoy!
 
-# Auto-update on-premise
+# Auto-update self-hosted
 
 For you, still simple, the changes are the name of setting `autoUpdateUrl` and the change from `get` to `post`
 
