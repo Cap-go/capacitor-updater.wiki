@@ -22,8 +22,8 @@ You can also use `--apikey=********` in every command to override it
 Optionally, you can give:
 
 - `[appId]` your app ID the format `com.test.app` is explained **[here](https://capacitorjs.com/docs/cli/init)**
-- icon with `-icon /path/to/my/icon` to have a custom icon in the list
-- name with `-name test` to have a custom name in the list
+- icon with `--icon /path/to/my/icon` to have a custom icon in the list
+- name with `--name test` to have a custom name in the list
 
 Example of capacitor.config.json for appId and AppName, the icon is guess in the resources folder
 ```
@@ -41,10 +41,10 @@ Example of capacitor.config.json for appId and AppName, the icon is guess in the
 Optionally, you can give:
 
 - `[appId]` is your app ID the format is explained **[here](https://capacitorjs.com/docs/cli/init)**
-- icon with `-path ./www` to send your code to the cloud
-- channel with `-channel prod` to link this version to channel by default, it's `dev`
-- version with `-version 1.0.0` to choose the version number, if not provided it use the one in the `package.json`
-- external zip link with `-external` to use zipped version from external storage, it should be a zip URL in HTTPS
+- icon with `--path ./www` to send your code to the cloud
+- channel with `--channel prod` to link this version to channel by default, it's `dev`
+- version with `--version 1.0.0` to choose the version number, if not provided it use the one in the `package.json`
+- external zip link with `--external` to use zipped version from external storage, it should be a zip URL in HTTPS
 > ⭐️ External option help to unlock 2 cases: `corporate with privacy concern`, don't send the code to a third part and `app bigger than 30 mbs`. With this setting capgo store only the link to the zip and send the link to all app
 
 > 👀 Capgo cloud never look of what is in the link (for externa option), or in the code when stored. This will be write in the privacy policy, i have to ask a lawyer to make it clear in legal point of view.
@@ -69,9 +69,9 @@ Example of package.json for version
 Optionally, you can give:
 
 - `[appId]` your app ID the format is explained **[here](https://capacitorjs.com/docs/cli/init)**
-- `-version` your app version already sent to the cloud
-- `-channel` the channel you want to link the version, it doesn't exist it will be created
-- `-state` set the channel state, can be private or public. To use in your app, channel need to be public.
+- `--version` your app version already sent to the cloud
+- `--channel` the channel you want to link the version, it doesn't exist it will be created
+- `--state` set the channel state, can be private or public. To use in your app, channel need to be public.
 
 ### **Delete package to Cloud**
 
