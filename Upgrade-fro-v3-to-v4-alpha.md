@@ -42,6 +42,7 @@ interface BundleInfo {
 - `updateUrl` move from `get` to `post`, since custom headers were a problem to some of you and post is more logical, all previous headers go to the body and prefix `cap_` disappear.
 - `versionName` method is deleted, in favor of `getId`
 - list return now a list of `BundleInfo`
+- Rename `getId` in `getDeviceId`
 
 # News
 
