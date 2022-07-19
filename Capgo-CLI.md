@@ -73,7 +73,7 @@ Optionally, you can give:
 - `--channel` the channel you want to link the version, it doesn't exist it will be created
 - `--state` set the channel state, can be private or public. To use in your app, channel need to be public.
 
-### **Delete package to Cloud**
+### **Delete package or version to Cloud**
 
 `npx @capgo/cli delete [appId]` 
 
@@ -84,6 +84,7 @@ Optionally, you can give:
 Optionally, you can give:
 
 `--local` This will store your login in the local repo and git ignore it.
+`--version` with the version number will only delete this version
 
 ## Ci integration
 
