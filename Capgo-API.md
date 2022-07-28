@@ -105,3 +105,39 @@ and optionally `channel` name as URL parameter to receive one:
     os_version?: string | undefined;
 }
 ```
+
+
+# Versions
+This endpoint allows you to check and modify all versions link to your app
+
+GET  `https://capgo.app/api/versions`
+
+Send `app_id` as URL parameter and receive array of channel:
+```javascript
+{
+    id: number;
+    created_at: string;
+    name: string;
+    app_id: string;
+    version: number;
+    created_by: string;
+    updated_at: string;
+    public: boolean;
+    disableAutoUpdateUnderNative: boolean;
+    disableAutoUpdateToMajor: boolean;
+}[]
+```
+
+DELETE `https://capgo.app/api/versions`
+
+Send this
+```typescript
+interface Version {
+  app_id?: string
+}
+```
+
+receive this:
+```javascript
+{ status: 'ok' }
+```
