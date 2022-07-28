@@ -7,7 +7,9 @@ you get it [there](https://web.capgo.app/app/apikeys)
 # Channels
 This endpoint allows you to check and modify all available Channels of your app
 
-POST `https://capgo.app/api/channel`
+## POST
+
+`https://capgo.app/api/channel`
 
 Send this
 ```typescript
@@ -25,7 +27,8 @@ receive this:
 ```
 
 
-GET  `https://capgo.app/api/channel`
+## GET
+`https://capgo.app/api/channel`
 
 Send `appid` as URL parameter and receive array of channel:
 ```javascript
@@ -58,7 +61,8 @@ and optionally `channel` name as URL parameter to receive one:
 }
 ```
 
-DELETE `https://capgo.app/api/channel`
+## DELETE
+`https://capgo.app/api/channel`
 
 Send this
 ```typescript
@@ -75,7 +79,8 @@ receive this:
 # Devices
 This endpoint allows you to check and modify all devices link to your app
 
-POST `https://capgo.app/api/device`
+##POST
+`https://capgo.app/api/device`
 
 Send this
 ```typescript
@@ -91,7 +96,8 @@ receive this:
 ```javascript
 { status: 'ok' }
 ```
-GET  `https://capgo.app/api/device`
+## GET 
+`https://capgo.app/api/device`
 
 Send `appid` as URL parameter and receive array of channel:
 ```javascript
@@ -120,7 +126,8 @@ and optionally `channel` name as URL parameter to receive one:
 }
 ```
 
-DELETE `https://capgo.app/api/device`
+## DELETE
+`https://capgo.app/api/device`
 
 Send this
 ```typescript
@@ -137,7 +144,8 @@ receive this:
 # Versions
 This endpoint allows you to check and modify all versions link to your app
 
-GET  `https://capgo.app/api/versions`
+## GET
+`https://capgo.app/api/versions`
 
 Send `app_id` as URL parameter and receive array of channel:
 ```javascript
@@ -155,7 +163,8 @@ Send `app_id` as URL parameter and receive array of channel:
 }[]
 ```
 
-DELETE `https://capgo.app/api/versions`
+## DELETE
+`https://capgo.app/api/versions`
 
 Send this
 ```typescript
