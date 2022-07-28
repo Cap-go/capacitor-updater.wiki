@@ -7,12 +7,12 @@ you get it [there](https://web.capgo.app/app/apikeys)
 # Channels
 This endpoint allows you to check and modify all available Channels of your app
 
-POST `https://capgo.app/api/channels`
+POST `https://capgo.app/api/channel`
 
 Send this
 ```typescript
 interface ChannelSet {
-  appid: string
+  app_id: string
   channel: string
   version?: string
   public?: boolean
@@ -25,7 +25,7 @@ receive this:
 ```
 
 
-GET  `https://capgo.app/api/channels`
+GET  `https://capgo.app/api/channel`
 
 Send `appid` as URL parameter and receive array of channel:
 ```javascript
@@ -56,6 +56,20 @@ and optionally `channel` name as URL parameter to receive one:
     disableAutoUpdateUnderNative: boolean;
     disableAutoUpdateToMajor: boolean;
 }
+```
+
+DELETE `https://capgo.app/api/channel`
+
+Send this
+```typescript
+interface Channel {
+  channel: string
+}
+```
+
+receive this:
+```javascript
+{ status: 'ok' }
 ```
 
 # Devices
@@ -106,6 +120,19 @@ and optionally `channel` name as URL parameter to receive one:
 }
 ```
 
+DELETE `https://capgo.app/api/device`
+
+Send this
+```typescript
+interface Version {
+  device_id: string
+}
+```
+
+receive this:
+```javascript
+{ status: 'ok' }
+```
 
 # Versions
 This endpoint allows you to check and modify all versions link to your app
@@ -133,7 +160,7 @@ DELETE `https://capgo.app/api/versions`
 Send this
 ```typescript
 interface Version {
-  app_id?: string
+  app_id: string
 }
 ```
 
